@@ -1,0 +1,106 @@
+
+
+sudo yum install java-17-amazon-corretto -y
+ 
+sudo wget -O /etc/yum.repos.d/jenkins.repo \
+https://pkg.jenkins.io/redhat-stable/jenkins.repo
+ 
+sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
+ 
+sudo yum install Jenkins -y
+
+sudo systemctl enable jenkins
+sudo systemctl start Jenkins
+sudo systemctl status Jenkins
+
+
+
+
+Commands while using Linux
+
+sudo yum update -y
+ 
+sudo yum install docker -y
+ 
+sudo systemctl start docker
+ 
+sudo systemctl enable docker
+ 
+sudo usermod -aG docker ec2-user
+ 
+newgrp docker
+ 
+docker –version
+ 
+sudo wget -O /etc/yum.repos.d/jenkins.repo \
+https://pkg.jenkins.io/redhat-stable/jenkins.repo
+ 
+sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
+ 
+sudo yum install java-21-amazon-corretto -y
+ 
+java -version
+ 
+2. Install Jenkins
+ 
+sudo yum install jenkins -y
+ 
+sudo systemctl enable jenkins
+ 
+sudo systemctl start jenkins
+ 
+sudo systemctl status Jenkins
+
+3. Git
+sudo yum install git -y
+
+4. Docker 
+sudo usermod -aG docker jenkins
+
+docker images
+docker login
+docker tag sample-image ruphan24/sample-image:latest
+docker push ruphan24/sample-image:latest
+
+Commands while using Ubuntu
+
+
+sudo apt update && sudo apt upgrade -y
+
+1.git 
+sudo apt install git -y
+
+2.Docker
+
+sudo apt remove docker docker-engine docker.io containerd runc
+
+sudo apt install apt-transport-https ca-certificates curl software-properties-common -y
+
+sudo apt update
+sudo apt install docker-ce docker-ce-cli containerd.io -y
+sudo systemctl start docker
+sudo systemctl enable docker
+docker --version
+
+3.Java
+
+sudo apt install openjdk-17-jdk -y
+
+4.Jenkins
+
+curl -fsSL https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo tee \
+  /usr/share/keyrings/jenkins-keyring.asc > /dev/null
+
+echo deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc] \
+  https://pkg.jenkins.io/debian-stable binary/ | sudo tee \
+  /etc/apt/sources.list.d/jenkins.list > /dev/null
+
+sudo apt update
+sudo apt install jenkins -y
+
+sudo systemctl start jenkins
+sudo systemctl enable Jenkins
+
+sudo systemctl status Jenkins
+
+
